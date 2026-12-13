@@ -100,6 +100,7 @@ docker compose logs --tail=100 pi-durable-assistant
 | 直接跑起来并确认功能正常 | [快速开始与验收](docs/GETTING_STARTED.md) |
 | 查看所有 `.env` 项和模型/API 接法 | [配置说明](docs/CONFIGURATION.md) |
 | 在 Docker / VPS 上运行及保护数据 | [部署与备份注意事项](docs/DEPLOYMENT.md) |
+| 需要 24 小时云端自托管选机参考 | [海外 VPS 实时现货与优惠码速查（按内存/支付宝筛选）](https://www.legacyvps.com/scanidc/budget/20-50) |
 | 扫码连接微信、处理 iLink 问题 | [微信接入手册](docs/WECHAT.md) |
 | 处理启动失败、权限、模型与消息问题 | [故障排查](docs/TROUBLESHOOTING.md) |
 | 理解 v3 Durable 任务架构与 API | [v3 设计与验收记录](docs/V3_PLAN.md) |
