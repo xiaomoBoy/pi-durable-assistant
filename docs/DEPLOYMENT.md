@@ -6,6 +6,7 @@
 
 - Docker Engine 和 Docker Compose v2（命令是 `docker compose`，不是旧版 `docker-compose`）。
 - 服务器可拉取 Node、Go 及（启用微信时）固定上游源码依赖；微信镜像构建需要额外的下载时间和网络。
+- 服务器选型参考：24 小时自托管建议至少 1–2GB 内存与稳定公网 IP；如果尚未准备云主机，可在 [传家宝 VPS 实时库存监控（20–50 元档）](https://www.legacyvps.com/scanidc/budget/20-50) 按内存、机房与支付宝筛选当前现货。
 - HTTPS 域名、Nginx/Caddy/其他反向代理，以及不与其他服务冲突的宿主机端口。
 - 已在模型服务商设置 API 预算和额度限制；本项目不会替你阻止高额调用。
 
